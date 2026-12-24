@@ -1,0 +1,497 @@
+:root {
+  --ink: #1d2b25;
+  --muted: #56645d;
+  --green: #0f5a43;
+  --green-dark: #0a4030;
+  --yellow: #ffc93c;
+  --red: #c2321f;
+  --brown: #8a4b12;
+  --line: #d9dfd6;
+  --page: #f5f7f3;
+  --white: #ffffff;
+}
+
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  background:#f5f7f3;
+  color: #1d2b25;
+  font: 16px/1.5 "Golos Text", "Segoe UI", Arial, sans-serif;
+}
+
+h2,
+h3,
+caption,
+.logo {
+  font-family: "Unbounded", "Trebuchet MS", Arial, sans-serif;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: 26px;
+}
+
+h3 {
+  font-size: 17px;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Контейнер зд 4 */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* задание 13 */
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  padding: 48px 0;
+}
+
+/* задание 10*/
+
+.btn {
+  align-self: flex-start;
+  padding: 10px 20px;
+  border: 2px solid #0f5a43;
+  border-radius: 999px;
+  background: #0f5a43;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+
+.btn:hover {
+  background: #ffc93c;
+  color: #1d2b25;
+}
+
+.nav a:hover,
+.footer a:hover {
+  color: #ffc93c;
+  text-decoration-color: currentColor;
+}
+
+
+a:focus-visible,
+button:focus-visible,
+.promo:focus-visible,
+.filters input:focus-visible + .btn {
+  outline: 3px solid #1d2b25;
+  box-shadow: 0 0 0 6px #ffc93c;
+}
+
+/* задание 11 */
+
+.header,
+.footer {
+  background: #0a4030;
+  color: #ffffff;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 0;
+}
+
+.logo {
+  color: #ffc93c;
+  font-size: 28px;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+}
+
+.nav a,
+.footer a {
+  border-radius: 4px;
+  color: inherit;
+  text-decoration: underline transparent 2px;
+  text-underline-offset: 6px;
+  transition: color 0.2s;
+}
+
+/*  Хит недели (задание 12)
+   ширины 40% и 60%, gap: 24px, без горизонтальной прокрутки. */
+
+.hit {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.hit-photo {
+  width: 40%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.hit-text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 60%;
+}
+
+.hit h2 {
+  font-size: 34px;
+}
+
+.hit p {
+  max-width: 58ch;
+  font-size: 18px;
+}
+
+/* задание 16 */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  position: relative;
+}
+
+
+.filters input {
+  position: absolute;
+  opacity: 0;
+}
+
+.filters input:not(:checked) + .btn:not(:hover) {
+  background: transparent;
+  color: #0f5a43;
+}
+
+/* :has() проверяет, какая радиокнопка выбрана внутри main AI подсказал*/
+main:has(#show-hot:checked) .cold,
+main:has(#show-cold:checked) .hot {
+  display: none;
+}
+
+/* задание 13 */
+
+section h2 {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #0f5a43;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* задания 4–6. calc браузер сам считает размер. Он удобен тем, что в одной формуле можно смешивать % и px. */
+
+.card {
+  display: flex;
+  flex: 1 1 calc((100% - 60px) / 4);
+  flex-direction: column;
+  gap: 12px;
+  max-width: calc((100% - 20px) / 2);
+  padding: 20px;
+  border: 2px solid 	#d9dfd6;
+  border-radius: 16px;
+  background:  #ffffff; 
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.card p {
+  color: #56645d;
+}
+
+.card ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-size: 14px;
+}
+
+.card li::before {
+  content: "• ";
+  color: #0f5a43;
+}
+
+.card .btn {
+  margin-top: auto;
+}
+
+
+.photo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #f3dcc3;
+}
+
+#tea .photo {
+  background: #d5e8c8;
+}
+
+#desserts .photo {
+  background: #f8d3d6;
+}
+
+
+.photo img {
+  height: 180px;
+  object-fit: contain;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #ffc93c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+
+.price {
+  color: #0f5a43;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+#coffee .price {
+  color: #8a4b12;
+}
+
+.sale .price,
+#coffee .sale .price {
+  color: #c2321f;
+}
+
+.price del {
+  color: #56645d;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+
+
+.new {
+  border-color: #ffc93c;
+}
+
+.sale {
+  border-color: #eda89d;
+  background: #fff6f3;
+}
+
+.sale .badge {
+  background: #c2321f;
+  color: 	#ffffff;
+}
+
+/* задание 15 */
+
+.card:hover {
+  border-color: #0f5a43;
+  background: #eaf4ea;
+}
+
+/*  Акция дня (задание 9)  */
+
+.promo {
+  height: 220px;
+  overflow: auto;
+  padding: 28px 32px;
+  border-radius: 16px;
+  background: #ffc93c;
+}
+
+.promo p {
+  max-width: 75ch;
+  margin-top: 12px;
+}
+
+/* Таблица и форма (задания 17 и 18) */
+
+.order-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.panel {
+  flex: 1 1 420px;
+  min-width: 0;
+  padding: 28px;
+  border-radius: 16px;
+  background: 	#ffffff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+caption {
+  margin-bottom: 16px;
+  font-size: 26px;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 15px 6px;
+  border-bottom: 1px solid #d9dfd6;
+  text-align: right;
+}
+
+th:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+
+td {
+  white-space: nowrap;
+}
+/*display: block превращает строчный элемент в блочный.*/
+small {
+  display: block;
+  color: #56645d;
+  font-weight: 400;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+form label {
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+form input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #87958d;
+  border-radius: 8px;
+  background: 	#ffffff;
+  color: inherit;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+form input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #ffc93c;
+  border-color: #0f5a43;
+}
+
+form .btn {
+  margin-top: 14px;
+}
+
+/*задание 20 */
+
+.footer-inner {
+  display: flex;
+  gap: 32px;
+  padding: 40px 0;
+}
+
+.footer-col {
+  flex: 1;
+}
+
+.footer h2 {
+  margin-bottom: 10px;
+  color: #ffc93c;
+  font-size: 17px;
+}
+
+address {
+  font-style: normal;
+}
+
+/* задание 19 */
+
+@media (max-width: 1240px) {
+  .container {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}
+
+ 
+@media (max-width: 900px) {
+  .card {
+    flex-basis: calc((100% - 20px) / 2);
+  }
+}
+
+
+@media (max-width: 600px) {
+  .card {
+    flex-basis: 100%;
+    max-width: none;
+  }
+
+  .header-inner,
+  .hit,
+  .footer-inner {
+    flex-direction: column;
+  }
+
+  .hit-photo,
+  .hit-text {
+    width: 100%;
+  }
+
+  .hit h2 {
+    font-size: 26px;
+  }
+
+  .panel {
+    padding: 20px 16px;
+  }
+}
+
+

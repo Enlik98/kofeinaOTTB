@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кофейня «OTTB on tog`yz toqsan bir»</title>
+  <meta name="description" content="Меню кофейни «OTTB on tog`yz toqsan bir»: кофе, чай, десерты, цены и предзаказ.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+ 
+  <header class="header">
+    <div class="container header-inner">
+      <h1 class="logo">OTTB on tog`yz toqsan bir</h1>
+      <nav class="nav" aria-label="Разделы меню">
+        <a href="#coffee">Кофе</a>
+        <a href="#tea">Чай</a>
+        <a href="#desserts">Десерты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+<!-- Задание 12 -->
+    <article class="hit">
+      <img class="hit-photo" src="C:\Users\acer\Desktop\my.html\images.jpe" alt="Чашка капучино с рисунком на пенке, вид сверху" width="400" height="300">
+      <div class="hit-text">
+        <h2>Хит недели: капучино</h2>
+        <p>Двойной эспрессо и плотная молочная пенка. На этой неделе варим его на зерне из Эфиопии: в чашке слышны абрикос и молочный шоколад.</p>
+        <p>Если пьёте без молока, попросите овсяное. Цена не изменится.</p>
+        <a class="btn" href="#order">Заказать</a>
+      </div>
+    </article>
+
+    <!-- Задание 16: фильтр без JavaScript. -->
+    <div class="filters" role="radiogroup" aria-label="Какие напитки показать">
+      <input type="radio" name="filter" id="show-all" checked>
+      <label class="btn" for="show-all">Все</label>
+      <input type="radio" name="filter" id="show-hot">
+      <label class="btn" for="show-hot">Горячие</label>
+      <input type="radio" name="filter" id="show-cold">
+      <label class="btn" for="show-cold">Холодные</label>
+    </div>
+
+    <!-- Категория: Кофе -->
+    <section id="coffee">
+      <h2>Кофе</h2>
+      <div class="cards">
+
+        <article class="card hot">
+          <div class="photo">
+            <img src="C:\Users\acer\Desktop\my.html\80293c94-a347-4586-a4f4-bca3063f7156.webp" alt="Американо в белой чашке" width="400" height="300">
+          </div>
+          <h3>Американо</h3>
+          <p>Чёрный кофе с мягкой горчинкой.</p>
+          <ul>
+            <li>эспрессо</li>
+            <li>вода</li>
+          </ul>
+          <span class="price">от 1600 тг</span>
+          <a class="btn" href="#order">Заказать</a>
+        </article>
+
+        <article class="card hot">
+          <div class="photo">
+            <img src="C:\Users\acer\Desktop\my.html\kapuchino.jpg" alt="Капучино в белой чашке" width="400" height="300">
+          </div>
+          <h3>Капучино</h3>
+          <p>Двойной эспрессо под плотной молочной пенкой.</p>
+          <ul>
+            <li>эспрессо</li>
+            <li>молоко</li>
+          </ul>
+          <span class="price">от 2100 тг</span>
+          <a class="btn" href="#order">Заказать</a>
+        </article>
+
+        <article class="card new hot">
+          <div class="photo">
+            <img src="C:\Users\acer\Desktop\my.html\24ce9329-1e2a-4c5e-99ec-663e8f9b3bec.webp" alt="Лавандовый раф в белой чашке" width="400" height="300">
+            <span class="badge">Новинка</span>
+          </div>
+          <h3>Раф с лавандой</h3>
+          <p>Сливочный, с цветочным ароматом. Сахар кладём по вашему вкусу.</p>
+          <ul>
+            <li>эспрессо</li>
+            <li>сливки</li>
+            <li>лаванда</li>
+          </ul>
+          <span class="price">от 2600 тг</span>
+          <a class="btn" href="#order">Заказать</a>
+        </article>
+
+        <article class="card sale cold">
+          <div class="photo">
+            <img src="C:\Users\acer\Desktop\my.html\3c25c0cb-bcd3-4e85-a403-e61306b94257.webp" alt="Айс-латте со льдом в высоком стакане" width="400" height="300">
+            <span class="badge">−500 тг</span>
+          </div>
+          <h3>Айс-латте</h3>
+          <p>Холодное молоко, лёд и эспрессо слоями.</p>
+          <ul>
+            <li>эспрессо</li>
+            <li>молоко</li>
+            <li>лёд</li>
+          </ul>
+          <span class="price">от 2100 тг <del>2600 тг</del></span>
+          <a class="btn" href="#order">Заказать</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Категория: Чай -->
+    <section id="tea">
+      <h2>Чай</h2>
+      <div class="cards">
+
+        <article class="card hot">
+          <div class="photo">
+            <img src="C:\Users\acer\Desktop\my.html\b1022fad-427d-4031-ba55-62059d3977c3.webp" alt="Облепиховый чай в стеклянном чайнике" width="400" height="300">
+          </div>
+          <h3>Облепиховый чай</h3>
+          <p>Кисло-сладкий и согревающий, с целыми ягодами.</p>
+          <ul>
+            <li>облепиха</li>
+            <li>имбирь</li>
+            <li>мёд</li>
+          </ul>
+          <span class="price">от 1900 тг</span>
+          <a class="btn" href="#order">Заказать</a>
+        </article>
+
+        <article class="card new cold">
+          <div class="photo">
+            <img src="C:\Users\acer\Desktop\my.html\c5699bdd-9bce-4026-b205-da419e868a98.webp" alt="Матча-тоник со льдом и лаймом" width="400" height="300">
+            <span class="badge">Новинка</span>
+          </div>
+          <h3>Матча-тоник</h3>
+          <p>Японский зелёный чай, ледяной тоник и долька лайма.</p>
+          <ul>
+            <li>матча</li>
+            <li>тоник</li>
+            <li>лайм</li>
+          </ul>
+          <span class="price">от 2400 тг</span>
+          <a class="btn" href="#order">Заказать</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Категория: Десерты -->
+    <section id="desserts">
+      <h2>Десерты</h2>
+      <div class="cards">
+
+        <article class="card">
+          <div class="photo">
+            <img src="C:\Users\acer\Desktop\my.html\c6f167c9-ace5-4024-8083-049706b1f9af.webp" alt="Кусочек чизкейка с ягодами" width="400" height="300">
+          </div>
+          <h3>Чизкейк с ягодами</h3>
+          <p>Нежный сливочный сыр на песочной основе.</p>
+          <ul>
+            <li>сливочный сыр</li>
+            <li>печенье</li>
+            <li>малина</li>
+          </ul>
+          <span class="price">2800 тг</span>
+          <a class="btn" href="#order">Заказать</a>
+        </article>
+
+        <article class="card sale">
+          <div class="photo">
+            <img src="C:\Users\acer\Desktop\my.html\b238825d-f08b-46ff-8fda-5afbac0a7aaf.webp" alt="Румяный круассан" width="400" height="300">
+            <span class="badge">−400 тг</span>
+          </div>
+          <h3>Круассан</h3>
+          <p>Слоёный, на сливочном масле. Печём каждое утро.</p>
+          <ul>
+            <li>мука</li>
+            <li>масло</li>
+            <li>молоко</li>
+          </ul>
+          <span class="price">1200 тг <del>1600 тг</del></span>
+          <a class="btn" href="#order">Заказать</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Задание 9: прокручивать блок с клавиатуры. Акция не относится к самому меню, поэтому я вынесла её в aside, мне подсказал AI -->
+    <aside class="promo">
+      <h2>Акция дня: второй кофе за полцены</h2>
+      <p>Приходите вдвоём с 12:00 до 15:00: первый напиток оплачиваете полностью, а второй такого же объёма получаете со скидкой 50%.</p>
+      <p>Скидка действует на напитки из разделов «Кофе» и «Чай» в объёмах S, M и L. Если напитки стоят по-разному, половину цены считаем от более дешёвого.</p>
+      <p>Акция не суммируется с другими скидками: на айс-латте уже действует сниженная цена, поэтому вторым напитком со скидкой он быть не может.</p>
+      <p>Растительное молоко входит в цену, а сиропы и дополнительный эспрессо оплачиваются отдельно.</p>
+      <p>Можно оформить предзаказ через форму ниже. Напишите в комментарии «акция» и время, к которому придёте, и мы приготовим оба напитка к вашему приходу.</p>
+      <p>Количество участий не ограничено: четыре напитка в одном заказе считаются как две пары.</p>
+    </aside>
+
+    <div class="order-row">
+
+      <!-- Задание 17: таблица цен -->
+      <div class="panel">
+        <table>
+          <caption>Объёмы и цены</caption>
+          <thead>
+            <tr>
+              <th scope="col">Напиток</th>
+              <th scope="col">S <small>250 мл</small></th>
+              <th scope="col">M <small>350 мл</small></th>
+              <th scope="col">L <small>450 мл</small></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Американо</th><td>1600 тг</td><td>1900 тг</td><td>2200 тг</td></tr>
+            <tr><th scope="row">Капучино</th><td>2100 тг</td><td>2500 тг</td><td>2900 тг</td></tr>
+            <tr><th scope="row">Раф с лавандой</th><td>2600 тг</td><td>3000 тг</td><td>3400 тг</td></tr>
+            <tr><th scope="row">Айс-латте</th><td>2100 тг</td><td>2500 тг</td><td>2900 тг</td></tr>
+            <tr><th scope="row">Облепиховый чай</th><td>1900 тг</td><td>2300 тг</td><td>2700 тг</td></tr>
+            <tr><th scope="row">Матча-тоник</th><td>2400 тг</td><td>2800 тг</td><td>3200 тг</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Задание 18: форма предзаказа -->
+      <form class="panel" id="order" action="#" method="post">
+        <h2>Предзаказ</h2>
+        <label for="name">Имя</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+
+        <label for="drink">Напиток</label>
+        <select id="drink" name="drink">
+          <option>Американо</option>
+          <option>Капучино</option>
+          <option>Раф с лавандой</option>
+          <option>Айс-латте</option>
+          <option>Облепиховый чай</option>
+          <option>Матча-тоник</option>
+        </select>
+
+        <label for="comment">Комментарий</label>
+        <textarea id="comment" name="comment" rows="3" placeholder="Объём, время, десерт к напитку"></textarea>
+
+        <button class="btn" type="submit">Отправить предзаказ</button>
+      </form>
+
+    </div>
+  </main>
+
+  <!-- Задание 20: подвал -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h2>Адрес</h2>
+        <address>ул. Сатпаева, 12<br>вход со двора</address>
+      </div>
+      <div class="footer-col">
+        <h2>Часы работы</h2>
+        <p>Пн–Пт: 8:00–22:00<br>Сб–Вс: 10:00–02:00</p>
+      </div>
+      <div class="footer-col">
+        <h2>Ссылки</h2>
+        <ul>
+          <li><a href="#coffee">Кофе</a></li>
+          <li><a href="#tea">Чай</a></li>
+          <li><a href="#desserts">Десерты</a></li>
+          <li><a href="#order">Предзаказ</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
